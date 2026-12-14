@@ -11,8 +11,8 @@
 <meta property="og:description" content="Rumah, kantor, dan kost bersih dengan kru terlatih. Harga jelas Rp5.000/m² dan garansi 2×24 jam.">
 <meta property="og:image" content="images/logo.jpg">
 <meta property="og:locale" content="id_ID">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="images/logo.jpg">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -48,11 +48,6 @@
 <a class="skip-link" href="#main">Lewati ke konten</a>
 
 <svg class="svg-defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="i-mark" viewBox="0 0 48 48">
-    <rect width="48" height="48" rx="14" fill="currentColor"/>
-    <path d="M33 16.7a10.6 10.6 0 1 0 0 14.6" fill="none" stroke="var(--mark-fg, #F7F7FF)" stroke-width="4.8" stroke-linecap="round"/>
-    <path d="M35.7 8.5l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z" fill="var(--mark-fg, #F7F7FF)"/>
-  </symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.8 4.8L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -75,9 +70,8 @@
 
 <header class="site-head" id="siteHead">
   <div class="container head-inner">
-    <a class="brand" href="#beranda">
-      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mark"/></svg>
-      <span class="brand-text"><span class="brand-word">cleancong</span><span class="brand-sub">Bondowoso</span></span>
+    <a class="brand" href="#beranda" aria-label="Cleancong — beranda">
+      <img class="brand-logo" src="images/logo-icon.png" alt="" width="360" height="333">
     </a>
     <nav class="nav" aria-label="Navigasi utama">
       <a href="#layanan">Layanan</a>
@@ -102,9 +96,8 @@
   <div class="mobile-menu__scrim" data-menu-close></div>
   <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Menu navigasi">
     <div class="mobile-menu__top">
-      <a class="brand" href="#beranda" data-menu-link>
-        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mark"/></svg>
-        <span class="brand-text"><span class="brand-word">cleancong</span><span class="brand-sub">Bondowoso</span></span>
+      <a class="brand" href="#beranda" data-menu-link aria-label="Cleancong — beranda">
+        <img class="brand-logo" src="images/logo-icon.png" alt="" width="360" height="333">
       </a>
       <button class="menu-btn" type="button" id="menuClose" aria-label="Tutup menu">
         <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
@@ -149,10 +142,15 @@
       <div class="art-stack">
         <article class="art-card art-card--ghost">
           <div class="art-top">
-            <span class="art-kicker">Cleaning service</span>
+            <span class="art-kicker">Hasil akhir</span>
             <span class="art-chip">Bondowoso</span>
           </div>
-          <img class="art-logo" src="images/logo.jpg" alt="Logo Cleancong" width="640" height="640">
+          <ul class="art-checklist">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dapur mengkilap</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Kamar mandi segar</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Lantai bebas debu</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Ruang lebih tenang</li>
+          </ul>
           <div class="art-bottom">
             <span class="art-chip">Rumah · Kantor · Kost</span>
             <svg class="art-sparkle" aria-hidden="true"><use href="#i-sparkle"/></svg>
@@ -646,9 +644,8 @@
 
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand brand--light" href="#beranda">
-          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mark"/></svg>
-          <span class="brand-text"><span class="brand-word">cleancong</span><span class="brand-sub">Bondowoso</span></span>
+        <a class="brand brand--light" href="#beranda" aria-label="Cleancong — beranda">
+          <span class="brand-tile"><img class="brand-logo" src="images/logo-icon.png" alt="" width="360" height="333"></span>
         </a>
         <p>Jasa kebersihan rumah, kantor, dan kost di Bondowoso. Kru terlatih, harga jelas, hasil bergaransi.</p>
       </div>

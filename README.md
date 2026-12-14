@@ -24,14 +24,16 @@ Lalu buka `http://localhost:8000`.
 - `index.html` — semua konten halaman.
 - `assets/css/styles.css` — design system dan layout.
 - `assets/js/main.js` — kalkulator, form WhatsApp, menu, animasi.
-- `assets/favicon.svg` — ikon situs.
-- `images/logo.jpg` — logo asli.
+- `assets/favicon.png` — ikon situs dari logo Cleancong.
+- `assets/apple-touch-icon.png` — ikon untuk layar utama iOS.
+- `images/logo-icon.png` — ikon logo transparan untuk header dan footer.
+- `images/logo.jpg` — file logo asli.
 
 Palet utama: `#F7F7FF` (ghost) dan `#27187E` (persian).
 
 ## Fitur
 
-- Hero editorial dengan wordmark, kartu harga, dan ticker layanan.
+- Hero editorial dengan kartu checklist hasil kebersihan dan ticker layanan.
 - Empat paket layanan yang bisa langsung memilih paket ke kalkulator.
 - Kalkulator interaktif: paket, luas (input + slider + stepper), frekuensi, dan add-on.
 - Ringkasan estimasi otomatis, diteruskan ke formulir pemesanan.
